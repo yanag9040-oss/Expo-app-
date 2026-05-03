@@ -1,0 +1,32 @@
+plugins = []
+headers = []
+redirects = [
+  { from = "/*", to = "/index.html", status = 200 }
+]
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "dist"
+publishOrigin = "ui"
+commandOrigin = "ui"
+command = "npm install && npm run build"
+
+[build.environment]
+NODE_VERSION = "22"
+EXPO_PUBLIC_SUPABASE_URL = "https://jnkzuablfxhjzruaeuat.supabase.co"
+EXPO_PUBLIC_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Impua3p1YWJsZnhoanpydWFldWF0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzc3NTE5OTIsImV4cCI6MjA5MzMyNzk5Mn0.WzhcRkziDJY8bbLqrY2gAy0WdMFamfAKarKGob10pnQ"
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
